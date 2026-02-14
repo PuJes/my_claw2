@@ -1,0 +1,19 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "duck-duck-scrape": "^2.2.7",
+    "formidable": "^3.5.4",
+    "iconv-lite": "^0.7.2",
+    "xlsx": "^0.18.5"
+  }
+}
