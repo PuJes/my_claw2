@@ -1,8 +1,6 @@
-# Core
 node_modules/
+*.log
 .DS_Store
 .env
-*.log
-
-# Large Files
-uploads/
+uploads/extracted/中继段-1.CSV
+.clawhub/
