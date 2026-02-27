@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-browser": {
+      "version": "0.2.0",
+      "installedAt": 1770860799227
+    },
+    "humanizer-zh": {
+      "version": "1.0.0",
+      "installedAt": 1771120458237
+    },
+    "mermaid-architect": {
+      "version": "1.0.0",
+      "installedAt": 1771120471377
+    },
+    "pa-admin-exec": {
+      "version": "1.0.0",
+      "installedAt": 1771120473727
+    }
+  }
+}
